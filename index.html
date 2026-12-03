@@ -26,11 +26,11 @@ h1 span{display:block;color:transparent;-webkit-text-stroke:1.5px var(--hot)}
 @media (prefers-reduced-motion:reduce){.funnel .l{animation:none;opacity:1}}
 section{padding:36px 0}
 h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800;letter-spacing:-.02em;margin-bottom:22px}
-.dip{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:center;background:linear-gradient(120deg,var(--surf2),var(--surf));border:1px solid var(--line);border-radius:26px;padding:28px 30px}
+.dip{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,42%);gap:24px 36px;align-items:center;background:linear-gradient(120deg,var(--surf2),var(--surf));border:1px solid var(--line);border-radius:26px;padding:38px 40px}
 .dip h3{font-size:1.5rem}
 .dip p{margin:6px 0 0;color:var(--muted)}
-.dip .n{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:3.4rem;color:var(--ice);line-height:1}
-.dip .n small{display:block;font-family:"DM Sans",sans-serif;font-weight:400;font-size:.9rem;color:var(--muted)}
+.qualification-photo{min-width:0;margin:0}
+.qualification-photo img{display:block;width:100%;max-height:260px;height:auto;object-fit:cover;border:1px solid var(--line);border-radius:14px}
 .bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
 .b{background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:22px;grid-column:span 2;border-top:3px solid var(--c,var(--glow))}
 .b.w3{grid-column:span 3}.b.w4{grid-column:span 4;border-radius:24px}
@@ -61,6 +61,11 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800;letter-spacing:-.02em;marg
 .campaign-stat span{color:var(--muted);font-size:.9rem}
 .campaign-source{margin:18px 0 0;color:var(--muted);font-size:.85rem}
 .campaign-evidence{margin:24px 0 0}
+.campaign-evidence summary{display:inline-flex;align-items:center;cursor:pointer;list-style:none;color:var(--hot);font-size:.9rem;transition:color .2s}
+.campaign-evidence summary::-webkit-details-marker{display:none}
+.campaign-evidence summary:hover{color:var(--text)}
+.campaign-evidence summary:focus-visible{outline:2px solid var(--ice);outline-offset:2px}
+.campaign-evidence figure{margin:14px 0 0}
 .campaign-evidence img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:16px}
 .campaign-evidence figcaption{margin-top:8px;color:var(--muted);font-size:.85rem}
 .b p{margin:0;color:var(--muted);font-size:.95rem}
@@ -97,7 +102,7 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800;letter-spacing:-.02em;marg
 @keyframes reveal{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){#learned.show{animation:none}}
 .end{height:56px}
-@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:48px}.funnel{max-width:260px}.b,.b.w3,.b.w4{grid-column:span 6}.experience-card{align-items:flex-start;flex-direction:column;gap:16px}.contact-layout{grid-template-columns:1fr}}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:48px}.funnel{max-width:260px}.b,.b.w3,.b.w4{grid-column:span 6}.dip{grid-template-columns:minmax(0,1fr);padding:30px 24px}.qualification-photo img{max-height:240px}.experience-card{align-items:flex-start;flex-direction:column;gap:16px}.contact-layout{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -117,57 +122,12 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800;letter-spacing:-.02em;marg
 </div>
 
 <section>
-<h2>How I can help your business</h2>
-<div class="svc">
-<div class="b" style="--c:var(--glow)"><h3>Search engine optimization</h3><p>Keyword research, on-page fixes, backlinks and audits, so customers find you on Google.</p></div>
-<div class="b" style="--c:var(--hot)"><h3>Google Ads campaigns</h3><p>Search, display and video ads set up and reviewed against your goals.</p></div>
-<div class="b" style="--c:var(--ice)"><h3>Social media marketing</h3><p>Strategy, audience management, campaigns and analytics for your pages.</p></div>
-<div class="b" style="--c:var(--sun)"><h3>Content and influencer marketing</h3><p>Content plans, distribution and influencer collaborations that fit your brand.</p></div>
-<div class="b" style="--c:var(--glow)"><h3>Analytics and reporting</h3><p>Google Analytics tracking and clear reports on what is working and what is not.</p></div>
-<div class="b" style="--c:var(--hot)"><h3>Digital strategy</h3><p>Clear goals, a channel strategy and a tactical plan before any money is spent.</p></div>
-</div>
-</section>
-
-<section>
-<h2>Experience</h2>
-<article class="experience-card">
-<div><h3>Digital Marketer</h3><p>Tradezen Gems</p></div>
-<span class="experience-status">Current role</span>
-</article>
-</section>
-
-<section>
-<h2>Campaign case study</h2>
-<article class="campaign-case">
-<h3>Gem and jewellery business sales campaign on Meta Ads</h3>
-<p class="campaign-meta">Facebook and Instagram ads aimed at jewellery buyers aged 18 to 55, using carousel and video ads to bring customers into messaging conversations. Campaign ran 23 Sep to 23 Oct 2026.</p>
-<div class="campaign-stats">
-<div class="campaign-stat" style="--stat-color:var(--ice)"><strong>56,374</strong><span>People reached</span></div>
-<div class="campaign-stat" style="--stat-color:var(--glow)"><strong>82,231</strong><span>Impressions</span></div>
-<div class="campaign-stat" style="--stat-color:var(--hot)"><strong>243</strong><span>Messaging conversations started</span></div>
-<div class="campaign-stat" style="--stat-color:var(--sun)"><strong>Rs 117.26</strong><span>Cost per messaging conversation</span></div>
-</div>
-<figure class="campaign-evidence">
-<img src="campaign-performance.png" alt="Meta Ads Manager campaign performance overview" loading="lazy">
-<figcaption>Meta Ads Manager performance overview, 20 Sep–25 Oct 2026.</figcaption>
-</figure>
-</article>
-</section>
-
-<section>
-<h2>Why work with me</h2>
-<div class="svc">
-<div class="b" style="--c:var(--ice)"><h3>Google certified</h3><p>Certified in Google Ads Search, Display, Creative and Video.</p></div>
-<div class="b" style="--c:var(--sun)"><h3>Full-funnel training</h3><p>Diploma-trained in strategy, SEO, social, content and paid ads, so your channels work together.</p></div>
-<div class="b" style="--c:var(--hot)"><h3>Decisions backed by data</h3><p>Every campaign is tracked and improved using analytics, not guesswork.</p></div>
-</div>
-</section>
-
-<section>
 <h2>Qualification</h2>
 <div class="dip" id="dip" role="button" tabindex="0" aria-expanded="false" aria-controls="learned">
 <div><h3>Digital Marketing Diploma</h3><p>Sri Lanka Institute of Marketing (SLIM)<br>Oct 2025 – Jul 2026</p><p class="hint">Click to see what I learned</p></div>
-<div class="n">4<small>Google Ads certifications</small></div>
+<figure class="qualification-photo">
+<img src="WhatsApp Image 2026-12-02 at 20.06.38.jpeg" alt="Dewmi receiving her Digital Marketing Diploma at SLIM" loading="lazy">
+</figure>
 </div>
 </section>
 
@@ -194,19 +154,69 @@ h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800;letter-spacing:-.02em;marg
 </section>
 
 <section>
+<h2>Skills</h2>
+<div class="chips">
+<span>SEO and keyword research</span><span>Google Ads (Search, Display, Video)</span><span>Social media strategy</span><span>Campaign management</span><span>Content marketing</span><span>Influencer marketing</span><span>Google Analytics</span><span>Programmatic advertising</span><span>Digital strategy and planning</span>
+</div>
+</section>
+
+<section>
+<h2>Experience</h2>
+<article class="experience-card">
+<div><h3>Digital Marketer</h3><p>Tradezen Gems</p></div>
+<span class="experience-status">Current role</span>
+</article>
+</section>
+
+<section>
+<h2>Campaign case study</h2>
+<article class="campaign-case">
+<h3>Gem and jewellery business sales campaign on Meta Ads</h3>
+<p class="campaign-meta">Facebook and Instagram ads aimed at jewellery buyers aged 18 to 55, using carousel and video ads to bring customers into messaging conversations. Campaign ran 23 Sep to 23 Oct 2026.</p>
+<div class="campaign-stats">
+<div class="campaign-stat" style="--stat-color:var(--ice)"><strong>56,374</strong><span>People reached</span></div>
+<div class="campaign-stat" style="--stat-color:var(--glow)"><strong>82,231</strong><span>Impressions</span></div>
+<div class="campaign-stat" style="--stat-color:var(--hot)"><strong>243</strong><span>Messaging conversations started</span></div>
+<div class="campaign-stat" style="--stat-color:var(--sun)"><strong>Rs 117.26</strong><span>Cost per messaging conversation</span></div>
+</div>
+<details class="campaign-evidence">
+<summary>Click to see evidence</summary>
+<figure>
+<img src="campaign-performance.png" alt="Meta Ads Manager campaign performance overview" loading="lazy">
+<figcaption>Meta Ads Manager performance overview, 20 Sep–25 Oct 2026.</figcaption>
+</figure>
+</details>
+</article>
+</section>
+
+<section>
+<h2>How I can help your business</h2>
+<div class="svc">
+<div class="b" style="--c:var(--glow)"><h3>Search engine optimization</h3><p>Keyword research, on-page fixes, backlinks and audits, so customers find you on Google.</p></div>
+<div class="b" style="--c:var(--hot)"><h3>Google Ads campaigns</h3><p>Search, display and video ads set up and reviewed against your goals.</p></div>
+<div class="b" style="--c:var(--ice)"><h3>Social media marketing</h3><p>Strategy, audience management, campaigns and analytics for your pages.</p></div>
+<div class="b" style="--c:var(--sun)"><h3>Content and influencer marketing</h3><p>Content plans, distribution and influencer collaborations that fit your brand.</p></div>
+<div class="b" style="--c:var(--glow)"><h3>Analytics and reporting</h3><p>Google Analytics tracking and clear reports on what is working and what is not.</p></div>
+<div class="b" style="--c:var(--hot)"><h3>Digital strategy</h3><p>Clear goals, a channel strategy and a tactical plan before any money is spent.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Why work with me</h2>
+<div class="svc">
+<div class="b" style="--c:var(--ice)"><h3>Google certified</h3><p>Certified in Google Ads Search, Display, Creative and Video.</p></div>
+<div class="b" style="--c:var(--sun)"><h3>Full-funnel training</h3><p>Diploma-trained in strategy, SEO, social, content and paid ads, so your channels work together.</p></div>
+<div class="b" style="--c:var(--hot)"><h3>Decisions backed by data</h3><p>Every campaign is tracked and improved using analytics, not guesswork.</p></div>
+</div>
+</section>
+
+<section>
 <h2>How we would work together</h2>
 <div class="steps">
 <div class="step"><b>1</b><h3>Understand</h3><p>Your business, customers and goals.</p></div>
 <div class="step"><b>2</b><h3>Plan</h3><p>Strategy, channels and a clear content or ad plan.</p></div>
 <div class="step"><b>3</b><h3>Launch</h3><p>Campaigns, content and SEO work go live.</p></div>
 <div class="step"><b>4</b><h3>Measure and improve</h3><p>Reports on results, then adjustments.</p></div>
-</div>
-</section>
-
-<section>
-<h2>Skills</h2>
-<div class="chips">
-<span>SEO and keyword research</span><span>Google Ads (Search, Display, Video)</span><span>Social media strategy</span><span>Campaign management</span><span>Content marketing</span><span>Influencer marketing</span><span>Google Analytics</span><span>Programmatic advertising</span><span>Digital strategy and planning</span>
 </div>
 </section>
 
